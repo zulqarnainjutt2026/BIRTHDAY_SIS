@@ -1,0 +1,41 @@
+
+body{
+margin:0;
+overflow:hidden;
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#ffd6e7,#ffe4ef,#fff0f7,#ffd9eb);
+}
+.container{
+max-width:850px;
+margin:40px auto;
+background:rgba(255,255,255,.85);
+padding:25px;
+border-radius:25px;
+text-align:center;
+box-shadow:0 0 25px rgba(255,105,180,.35);
+position:relative;
+z-index:2;
+}
+h1{color:#ff4f9a}
+.slideshow img{
+width:100%;
+max-height:320px;
+object-fit:cover;
+border-radius:15px;
+}
+#message{min-height:220px;line-height:1.8;font-size:18px}
+button{
+padding:14px 28px;border:none;border-radius:30px;
+background:#ff4f9a;color:#fff;cursor:pointer;font-size:18px
+}
+#countdown{
+position:fixed;inset:0;display:flex;align-items:center;justify-content:center;
+font-size:120px;background:#ffd9eb;z-index:10;font-weight:bold;color:#ff4f9a;
+}
+.floating{
+position:fixed;font-size:28px;animation:up 8s linear infinite;
+}
+@keyframes up{
+from{transform:translateY(100vh)}
+to{transform:translateY(-120px)}
+}
